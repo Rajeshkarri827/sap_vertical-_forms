@@ -1,0 +1,15 @@
+{
+  "EmployeeDetails": {
+    "EmpID": "E102",
+    "EmpName": "Rajesh Karri",
+    "Department": "IT",
+    "Designation": "Frontend Developer"
+  },
+  "EmployeeAddress": {
+    "Street": "123 MG Road",
+    "City": "Visakhapatnam",
+    "State": "Andhra Pradesh",
+    "Country": "India",
+    "ZipCode": "530017"
+  }
+}

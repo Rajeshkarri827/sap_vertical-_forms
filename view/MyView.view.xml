@@ -1,0 +1,59 @@
+<mvc:View
+    controllerName="anteric.info.demo.controller.MyView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+
+    <Page id="pageEmployeeInfo" title="Employee Information">
+
+        <f:SimpleForm
+            id="employeeForm"
+            editable="true"
+            layout="ResponsiveGridLayout"
+            title="Employee Form"
+            labelSpanXL="4"
+            labelSpanL="3"
+            labelSpanM="4"
+            columnsXL="2"
+            columnsL="1"
+            columnsM="1">
+
+            <f:content>
+
+                <core:Title id="titleEmpDetails" text="Employee Details" />
+
+                <Label id="lblEmpID" text="Employee ID" />
+                <Input id="inpEmpID" value="{/EmployeeDetails/EmpID}" />
+
+                <Label id="lblEmpName" text="Employee Name" />
+                <Input id="inpEmpName" value="{/EmployeeDetails/EmpName}" />
+
+                <Label id="lblDept" text="Department" />
+                <Input id="inpDept" value="{/EmployeeDetails/Department}" />
+
+                <Label id="lblDesignation" text="Designation" />
+                <Input id="inpDesignation" value="{/EmployeeDetails/Designation}" />
+
+
+                <core:Title id="titleEmpAddress" text="Employee Address" />
+
+                <Label id="lblStreet" text="Street" />
+                <Input id="inpStreet" value="{/EmployeeAddress/Street}" />
+
+                <Label id="lblCity" text="City" />
+                <Input id="inpCity" value="{/EmployeeAddress/City}" />
+
+                <Label id="lblState" text="State" />
+                <Input id="inpState" value="{/EmployeeAddress/State}" />
+
+                <Label id="lblCountry" text="Country" />
+                <Input id="inpCountry" value="{/EmployeeAddress/Country}" />
+
+                <Label id="lblZip" text="ZIP Code" />
+                <Input id="inpZip" value="{/EmployeeAddress/ZipCode}" />
+
+            </f:content>
+        </f:SimpleForm>
+    </Page>
+</mvc:View>
